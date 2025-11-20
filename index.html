@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leccion 4 - Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo.svg" 
+                        alt="Logo" width="30" height="24" 
+                        class="d-inline-block align-text-top">
+                    Tienda Online
+                </a>
+                <!-- Botón hamburguesa (vista móvil) -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                 <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Productos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="container my-5">
+    <h2 class="mb-4">Productos</h2>
+
+    <div class="row g-4">
+        <!-- CARD 1 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100">
+                <img src="./assets/img/imagen-01.webp" class="card-img-top" alt="Audífonos inalámbricos">
+                <div class="card-body ">
+                    <h5 class="card-title">Audífonos inalámbricos</h5>
+                    <p class="card-text">Sonido envolvente, batería de 20 horas y estuche de carga rápida.</p>
+                    <a href="#" class="btn btn-primary ">Ver más</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100">
+                <img src="./assets/img/imagen-02.webp" class="card-img-top" alt="Consola Retro Pocket">
+                <div class="card-body ">
+                    <h5 class="card-title">Consola Retro Pocket</h5>
+                    <p class="card-text">300 juegos clásicos, batería recargable y pantalla HD.</p>
+                    <a href="#" class="btn btn-primary ">Ver más</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100">
+                <img src="./assets/img/imagen-03.webp" class="card-img-top" alt="Taza “Programador Feliz”">
+                <div class="card-body ">
+                    <h5 class="card-title">Taza “Programador Feliz”</h5>
+                    <p class="card-text">Cerámica premium, 350ml y diseño resistente al calor.</p>
+                    <a href="#" class="btn btn-primary ">Ver más</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100">
+                <img src="./assets/img/imagen-04.avif" class="card-img-top" alt="Vela Aromática Vainilla">
+                <div class="card-body ">
+                    <h5 class="card-title">Vela Aromática Vainilla</h5>
+                    <p class="card-text">Aroma suave, 40 horas de duración y frasco de vidrio.</p>
+                    <a href="#" class="btn btn-primary ">Ver más</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100">
+                <img src="./assets/img/imagen-05.avif" class="card-img-top" alt="Lentes Urban Style">
+                <div class="card-body ">
+                    <h5 class="card-title">Lentes Urban Style</h5>
+                    <p class="card-text">Protección UV400, marco liviano y diseño unisex.</p>
+                    <a href="#" class="btn btn-primary ">Ver más</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100">
+                <img src="./assets/img/imagen-06.webp" class="card-img-top" alt="Agenda Clásica 2026">
+                <div class="card-body ">
+                    <h5 class="card-title">Agenda Clásica 2026</h5>
+                    <p class="card-text">200 páginas, papel de alta calidad y tapa dura.</p>
+                    <a href="#" class="btn btn-primary ">Ver más</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+    <footer></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
